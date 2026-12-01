@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Axell Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="photos/hamburger.png">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23000000'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='central' text-anchor='middle' font-family='Archivo, Arial, sans-serif' font-weight='900' font-size='36' fill='%23FFFFFF'%3EA%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<!--
+  ============ PANDUAN GAMBAR (photos/) ============
+  photos/header.png       -> foto besar di hero (sisi kanan) — Axel di pantai saat sunset
+  photos/hamburger.png    -> foto di panel menu (potret 3:4) — Axel berseragam merah
+  photos/intro.jpg        -> foto kecil di bagian introduction
+  photos/bw-*.jpg         -> best works (16:9): bw-karepmu, bw-orion-travel, bw-orioncode
+  principle thumbs (1..3) -> thumbnail work principles (Unsplash, abstract — tidak ada foto asli)
+  photos/pf-*.jpg         -> latest portfolio: pf-portofolio, pf-hidden-wonders,
+                             pf-atherion, pf-podcast, pf-iot
+  photos/about.jpg        -> foto di bagian about (potret)
+  photos/svc-*.jpg        -> services (kotak 1:1) + intro.jpg untuk slot ke-6
+  journey                 -> bw-karepmu/svc-karepmu (Karepmu), intro/about (MANIFEST),
+                             pf-iot/svc-iot (IoT Workshop)
+  testimoni               -> monogram inisial KP / AS / SB (bukan foto)
+-->
+
+<div id="menu"><div class="mn"><a href="#hero">Axell</a><a class="em" href="mailto:orionrusel@gmail.com">orionrusel@gmail.com</a><button id="mc" aria-label="Close"><i></i><i></i></button></div><div class="mi"><div class="mt">Axell <br>portofolio</div><div class="mp"><img src="photos/hamburger.png" alt="Axel" loading="eager" fetchpriority="high" decoding="async" onerror="this.style.display='none'"><span>A</span></div><div class="ml"><a href="#about" style="--i:0">About me</a><a href="#works" style="--i:1">Portfolio</a><a href="#testi" style="--i:2">Testimonials</a><a href="#faq" style="--i:3">FAQ</a><a class="btn" href="https://wa.me/62881036422291" style="--i:4"><span class="btn-roll"><span class="btn-roll-stack"><span class="btn-roll-copy">Book a call with me</span><span class="btn-roll-copy">Book a call with me</span></span></span></a></div></div></div>
+
+<nav id="nav"><a href="#hero">Axell</a><a class="em" href="mailto:orionrusel@gmail.com">orionrusel@gmail.com</a><button id="mb" aria-label="Menu"><i></i><i></i></button></nav>
+
+<header class="hero" id="hero">
+  <img class="himg" src="photos/header.png" alt="Axel on a beach at sunset" decoding="async" onload="this.closest('.hero').classList.add('has-img')" onerror="this.style.display='none'">
+  <div class="hov" id="hov"></div>
+  <div class="hc" id="hc">
+    <div class="top fade">
+      <div>Web Developer<br>Programming Instructor<br>UI/UX Designer</div>
+      <div class="r" style="font-variant-numeric:tabular-nums">SIDOARJO, ID /<br><span id="clock">00:00:00</span> <span id="tz">WIB</span></div>
+    </div>
+    <div>
+      <div class="mid">
+        <div class="yr fade">/12<small>Selected<br>projects</small></div>
+        <h1 class="sp" data-hero>Axell<br>Portofolio</h1>
+      </div>
+      <div class="foot fade">
+        <a class="btn" href="#works"><span class="btn-roll"><span class="btn-roll-stack"><span class="btn-roll-copy">Portfolio</span><span class="btn-roll-copy">Portfolio</span></span></span></a>
+        <div class="soc"><a href="https://www.instagram.com/_3xellentt" aria-label="Instagram"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.linkedin.com/in/russel-orion-exelent-de-misbach-827890367/" aria-label="LinkedIn"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://github.com/orionrusel-rgb" aria-label="GitHub"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="after">
+<section id="about"><div class="wrap">
+  <div class="lbl"><span>01</span><i></i><span>/introduction</span></div>
+  <div class="side"><span>/about me</span></div>
+  <div class="in">
+    <p class="lead sp">I build websites where design meets code. <span class="g">My work blends creativity with clean engineering — without losing meaning.</span></p>
+    <div class="row rv">
+      <div class="pic"><img src="photos/intro.jpg" alt="Axel" loading="lazy" decoding="async" onerror="this.style.display='none'">A</div>
+      <p>I am Axel — Web Developer, Programming Instructor and your partner in building for the web. I help brands, UMKM, and students turn ideas into real websites.</p>
+      <a class="btn" href="https://www.linkedin.com/in/russel-orion-exelent-de-misbach-827890367/" target="_blank" rel="noopener noreferrer"><span class="btn-roll"><span class="btn-roll-stack"><span class="btn-roll-copy">Resume</span><span class="btn-roll-copy">Resume</span></span></span></a>
+    </div>
+    <div class="mq rv"><span>/worked with</span><div class="tr"><div><b>Karepmu Project</b><b>Anugerah School</b><b>SMPN 1 Bojonegoro</b><b>SMK Telkom Sidoarjo</b><b>OrionCode</b><b>GDGoC IPB</b></div></div></div>
+  </div>
+</div></section>
+
+<section id="works"><div class="wrap">
+  <div class="lbl"><span>02</span><i></i><span>/featured</span></div>
+  <div class="side"><span>/featured</span></div>
+  <div class="in">
+    <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">best works</span></h2>
+    <div class="stack">
+      <a class="tile g1" href="https://orionrusel-rgb.github.io/karepmu-profile/"><img src="photos/bw-karepmu.jpg" alt="Karepmu Project Website" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Karepmu Project Website<small>Web Development / 2026</small></span></a>
+      <a class="tile g2" href="https://orionrusel-rgb.github.io/orion-travel/"><img src="photos/bw-orion-travel.jpg" alt="Orion Travel" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Orion Travel<small>Travel Website / 2026</small></span></a>
+      <a class="tile g5" href="https://orionrusel-rgb.github.io/OrionCode-Academy/"><img src="photos/bw-orioncode.jpg" alt="OrionCode Academy" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>OrionCode Academy<small>Bootcamp Website / 2026</small></span></a>
+    </div>
+    <h2 class="big" style="margin-top:80px;font-size:clamp(40px,8vw,120px)"><span class="d"><b></b><b></b></span><span class="sp">work principles</span></h2>
+    <div class="pl rv"><p>Formats are tailored for web and mobile.</p><p>Every project is tailored to the client and business</p></div>
+    <div class="pp">
+      <div class="pi rv"><div class="pt g2"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?q=80&w=1200&auto=format&fit=crop" alt="Transparency principle visual" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div><h3>Transparency</h3><p>we discuss goals and outcomes before starting</p></div></div>
+      <div class="pi rv"><div class="pt g4"><img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1200&auto=format&fit=crop" alt="Smart aesthetics principle visual" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div><h3>Smart aesthetics</h3><p>Not code for its own sake, but function and impact</p></div></div>
+      <div class="pi rv"><div class="pt g6"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1200&auto=format&fit=crop" alt="Value-driven design principle visual" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div><h3>Value-driven design</h3><p>every feature serves your goals</p></div></div>
+      <div class="pi rv pi-chips"><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Figma</span><span>Canva</span><span>GitHub</span><span>Scratch</span><span>Wokwi</span></div><div><h3>Honesty about technology</h3><p>Teknologi yang jujur: tidak melebih-lebihkan apa yang bisa dilakukan.</p></div></div>
+      <div class="pk rv"><div class="clk"><span><i></i>Indonesia</span><b id="pclock">00<em>:</em>00</b></div><div class="pq"><h3>I respect deadlines and take full ownership of quality.</h3><p>© I never use unlicensed work</p></div></div>
+    </div>
+    <div class="badges rv"><span>ONSP 2025</span><span>AITC</span><span>GDGoC IPB</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="lbl"><span>03</span><i></i><span>/portfolio</span></div>
+  <div class="side"><span>/works</span></div>
+  <div class="in">
+    <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">latest portfolio</span></h2>
+    <div class="lp">
+      <article class="pj full"><a class="tile g4" href="https://orionrusel-rgb.github.io/portofolio/" aria-label="Portofolio"><img src="photos/pf-portofolio.jpg" alt="Portofolio" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>Portofolio</h3><p><span>Personal Website</span><b>2026</b></p></div></article>
+      <article class="pj"><a class="tile g1" href="https://orionrusel-rgb.github.io/Slicing-Website/" aria-label="Hidden Wonders"><img src="photos/pf-hidden-wonders.jpg" alt="Hidden Wonders" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>Hidden Wonders</h3><p><span>Discover Indonesia</span><b>2026</b></p></div></article>
+      <article class="pj"><a class="tile g5" href="https://orionrusel-rgb.github.io/atherion/" aria-label="ATHERION"><img src="photos/pf-atherion.jpg" alt="ATHERION" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>ATHERION</h3><p><span>Energy Experience Site</span><b>2026</b></p></div></article>
+      <article class="pj"><a class="tile g3" href="https://orionrusel-rgb.github.io/podcast-raditya-dika/" aria-label="Podcast Raditya Dika"><img src="photos/pf-podcast.jpg" alt="Podcast Raditya Dika" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>Podcast Raditya Dika</h3><p><span>Podcast Website</span><b>2026</b></p></div></article>
+      <article class="pj"><a class="tile g6" href="https://github.com/orionrusel-rgb" aria-label="IoT Workshop"><img src="photos/pf-iot.jpg" alt="IoT Workshop" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>IoT Workshop</h3><p><span>Wokwi Simulation</span><b>2026</b></p></div></article>
+    </div>
+    <div style="margin-top:50px"><a class="btn" href="https://github.com/orionrusel-rgb"><span class="btn-roll"><span class="btn-roll-stack"><span class="btn-roll-copy">See all my works</span><span class="btn-roll-copy">See all my works</span></span></span></a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="lbl"><span>04</span><i></i><span>/about</span></div>
+  <div class="side"><span>/experience</span></div>
+  <div class="in">
+    <div class="abt">
+      <ul class="rv"><li><b>3</b>Work experiences</li><li><b>2</b>Certificates</li><li><b>8</b>Technologies</li><li><b>6</b>Live websites</li></ul>
+      <div class="abt-c"><p class="lead sp" style="font-size:clamp(26px,3.1vw,50px)">I'm Axel — I build with intent, <span class="g">where clarity meets impact, and technology enhances everyday work.</span></p>
+        <div><p class="ad rv">Teaching programming to students across Sidoarjo.<br>Building websites for local businesses and personal projects.</p>
+        <div class="soc2 rv"><a href="https://www.linkedin.com/in/russel-orion-exelent-de-misbach-827890367/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://github.com/orionrusel-rgb" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://www.instagram.com/_3xellentt" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></div></div></div>
+      <div class="portrait tile g0" style="aspect-ratio:1/1.05;padding:0"><img src="photos/about.jpg" alt="Axel" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+    </div>
+        <div class="facts rv">
+      <div><b data-n="12" data-s="+">0</b>Projects completed</div>
+      <div><b data-n="2" data-s="+">0</b>Years of experience</div>
+      <div><b data-n="3">0</b>Organizations served</div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="lbl"><span>/what i do</span><i></i><span>services</span></div>
+  <div class="side"><span>/what i do</span></div>
+  <div class="in">
+    <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">services</span></h2>
+    <div style="margin-top:50px">
+      <div class="sv rv"><div><h3>Website Development</h3><p>From landing pages to full multi-section sites — fast, responsive, and built with clean HTML, CSS, and JavaScript.</p></div><div class="t"><figure><div class="tile g5"><img src="photos/svc-karepmu.jpg" alt="Karepmu Project Website" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>Karepmu Project Website</b><span>Karepmu Project / 2026</span></figcaption></figure><figure><div class="tile g2"><img src="photos/svc-orion-travel.jpg" alt="Orion Travel" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>Orion Travel</b><span>Personal Project / 2026</span></figcaption></figure></div></div>
+      <div class="sv rv"><div><h3>UI/UX Design</h3><p>Interfaces that are clear and easy to use, designed around real people and real goals.</p></div><div class="t"><figure><div class="tile g4"><img src="photos/svc-portofolio.jpg" alt="Portofolio Personal Website" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>Portofolio Personal Website</b><span>Personal Project / 2026</span></figcaption></figure><figure><div class="tile g1"><img src="photos/svc-hidden-wonders.jpg" alt="Hidden Wonders" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>Hidden Wonders</b><span>Personal Project / 2026</span></figcaption></figure></div></div>
+      <div class="sv rv"><div><h3>Programming Instructor</h3><p>I teach Scratch, web basics, and IoT simulation — from one-day workshops to classroom sessions.</p></div><div class="t"><figure><div class="tile g3"><img src="photos/svc-iot.jpg" alt="IoT Workshop" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>IoT Workshop</b><span>SMPN 1 Bojonegoro / 2026</span></figcaption></figure><figure><div class="tile g6"><img src="photos/intro.jpg" alt="Smart Noise Detector" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>Smart Noise Detector</b><span>Personal Project / 2026</span></figcaption></figure></div></div>
+    </div>
+    <div style="margin-top:30px"><a class="btn" href="https://wa.me/62881036422291"><span class="btn-roll"><span class="btn-roll-stack"><span class="btn-roll-copy">Contact me</span><span class="btn-roll-copy">Contact me</span></span></span></a></div>
+  </div>
+</div></section>
+
+<section id="testi"><div class="wrap">
+  <div class="lbl"><span>05</span><i></i><span>/customers stories</span></div>
+  <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">testimonials</span></h2>
+  <div class="ts" id="ts"><div class="tk" id="tk">
+    <div class="ti" data-r="★★★★★ 5 / 5" data-q="Axel built our website fast and kept communicating clearly the whole week."><span class="st">★★★★★ 5 / 5</span><p>Axel built our website fast and kept communicating clearly the whole week.</p><div class="who"><b class="av2">KP</b><div>Karepmu Project Team<span>Internship Client</span></div></div></div>
+    <div class="ti" data-r="★★★★★ 5 / 5" data-q="The students were engaged from start to finish — clear, patient teaching."><span class="st">★★★★★ 5 / 5</span><p>The students were engaged from start to finish — clear, patient teaching.</p><div class="who"><b class="av2">AS</b><div>Anugerah School<span>Teaching Partner</span></div></div></div>
+    <div class="ti on" data-r="★★★★★ 5 / 5" data-q="A practical IoT session our students could actually follow."><span class="st">★★★★★ 5 / 5</span><p>A practical IoT session our students could actually follow.</p><div class="who"><b class="av2">SB</b><div>SMPN 1 Bojonegoro<span>Workshop Partner</span></div></div></div>
+    <div class="ti" data-r="★★★★★ 5 / 5" data-q="Axel built our website fast and kept communicating clearly the whole week."><span class="st">★★★★★ 5 / 5</span><p>Axel built our website fast and kept communicating clearly the whole week.</p><div class="who"><b class="av2">KP</b><div>Karepmu Project Team<span>Internship Client</span></div></div></div>
+  </div></div>
+  <div class="bq rv"><span class="br" id="br"></span><p class="q" id="bq"></p><div class="bm"><div class="who" id="bw"></div></div></div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <div class="lbl"><span>06</span><i></i><span>/journey</span></div>
+  <div class="side"><span>/journey</span></div>
+  <div class="in">
+    <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">my journey</span></h2>
+    <div class="jtabs rv" role="tablist"><button class="jt on" role="tab" aria-selected="true" data-p="karepmu">Karepmu Project</button><button class="jt" role="tab" aria-selected="false" data-p="manifest">Manifest 2026</button><button class="jt" role="tab" aria-selected="false" data-p="iot">IoT Workshop</button></div>
+    <div class="jp on" id="p-karepmu"><p class="lead sp">Karepmu Project — <span class="g">a one-week internship as Web Developer, where I became project leader.</span></p>
+    <div class="chs">
+      <div class="ch"><div class="chl"><span class="no rv">01 / JOIN</span><h3 class="sp">Menjadi intern Web Developer</h3><p class="rv">Magang satu minggu di Karepmu Project, UMKM souvenir custom, sebagai Web Developer.</p></div>
+        <div class="ph g4 rv"><img src="photos/bw-karepmu.jpg" alt="Menjadi intern Web Developer" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">02 / BRIEF</span><h3 class="sp">Memahami kebutuhan pelanggan</h3><p class="rv">Pelanggan butuh informasi souvenir yang lebih jelas sebelum memesan — bukan sekadar promosi media sosial.</p></div>
+        <div class="ph g3 rv"><img src="photos/svc-karepmu.jpg" alt="Memahami kebutuhan pelanggan" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">03 / BUILD</span><h3 class="sp">Membangun katalog web</h3><p class="rv">Memimpin tim membangun katalog web responsif (HTML, CSS, JavaScript) berisi spesifikasi produk, opsi kustomisasi, dan testimoni klien korporat.</p></div>
+        <div class="ph g5 rv"><img src="photos/bw-karepmu.jpg" alt="Membangun katalog web" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">04 / LEAD</span><h3 class="sp">Menjadi project leader</h3><p class="rv">Mengambil tanggung jawab lebih besar dan menjadi project leader selama magang.</p></div>
+        <div class="ph g2 rv"><img src="photos/svc-karepmu.jpg" alt="Menjadi project leader" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">05 / RESULT</span><h3 class="sp">Pesanan naik 15%</h3><p class="rv">Setelah katalog diluncurkan, pesanan naik 15% menurut hasil proyek, karena pembeli lebih mudah memahami informasi produk.</p></div>
+        <div class="ph g6 rv"><img src="photos/bw-karepmu.jpg" alt="Pesanan naik 15%" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+    </div></div>
+    <div class="jp" id="p-manifest"><p class="lead sp">Manifest 2026 — <span class="g">a business case competition at Institut Teknologi Sepuluh Nopember — and a lesson in data.</span></p>
+    <div class="chs">
+      <div class="ch"><div class="chl"><span class="no rv">01 / JOIN</span><h3 class="sp">Mengikuti MANIFEST 2026</h3><p class="rv">Bersama tim, mengikuti business case competition MANIFEST 2026 di Institut Teknologi Sepuluh Nopember.</p></div>
+        <div class="ph g4 rv"><img src="photos/intro.jpg" alt="Mengikuti MANIFEST 2026" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">02 / BRIEF</span><h3 class="sp">Mempelajari brief Livin’ by Mandiri</h3><p class="rv">Tantangannya: kampanye Livin’ by Mandiri untuk menambah pengguna di kalangan pelajar.</p></div>
+        <div class="ph g3 rv"><img src="photos/about.jpg" alt="Mempelajari brief Livin’ by Mandiri" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">03 / IDEA</span><h3 class="sp">Merancang kampanye</h3><p class="rv">Merancang ide games dan kampanye digital interaktif untuk mengajak remaja memakai Livin’ by Mandiri.</p></div>
+        <div class="ph g5 rv"><img src="photos/intro.jpg" alt="Merancang kampanye" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">04 / RESULT</span><h3 class="sp">Tidak lolos</h3><p class="rv">Proposal kami tidak lolos ke babak berikutnya — We did not qualify for the next round.</p></div>
+        <div class="ph g2 rv"><img src="photos/about.jpg" alt="Tidak lolos" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">05 / LESSON</span><h3 class="sp">Pelajaran dari data</h3><p class="rv">Kegagalan itu mengajarkan bahwa ide kreatif saja tidak cukup — solusi butuh data, strategi, dan pemahaman dunia nyata. Pelajaran ini yang membawaku ke Business Informatics.</p></div>
+        <div class="ph g6 rv"><img src="photos/intro.jpg" alt="Pelajaran dari data" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+    </div></div>
+    <div class="jp" id="p-iot"><p class="lead sp">IoT Workshop — <span class="g">teaching IoT simulation to students at SMPN 1 Bojonegoro.</span></p>
+    <div class="chs">
+      <div class="ch"><div class="chl"><span class="no rv">01 / START</span><h3 class="sp">Menjadi instruktur workshop</h3><p class="rv">Menjadi instruktur workshop IoT di SMPN 1 Bojonegoro pada 2026.</p></div>
+        <div class="ph g4 rv"><img src="photos/pf-iot.jpg" alt="Menjadi instruktur workshop" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">02 / PLAN</span><h3 class="sp">Menyiapkan materi IoT</h3><p class="rv">Menyiapkan materi IoT dengan ESP32 dan sensor MPU6050 untuk siswa SMP.</p></div>
+        <div class="ph g3 rv"><img src="photos/svc-iot.jpg" alt="Menyiapkan materi IoT" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">03 / SIMULATE</span><h3 class="sp">Simulasi Wokwi</h3><p class="rv">Sesi dijalankan sebagai simulasi di Wokwi, jadi semua siswa bisa mengikuti tanpa perangkat fisik.</p></div>
+        <div class="ph g5 rv"><img src="photos/pf-iot.jpg" alt="Simulasi Wokwi" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">04 / TEACH</span><h3 class="sp">Mengajar langsung</h3><p class="rv">Membimbing siswa merangkai dan memprogram simulasi IoT langkah demi langkah.</p></div>
+        <div class="ph g2 rv"><img src="photos/svc-iot.jpg" alt="Mengajar langsung" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">05 / FEEDBACK</span><h3 class="sp">Sesi yang bisa diikuti</h3><p class="rv">Siswa bisa mengikuti sesi dengan praktis — seperti kata SMPN 1 Bojonegoro: A practical IoT session our students could actually follow.</p></div>
+        <div class="ph g6 rv"><img src="photos/pf-iot.jpg" alt="Sesi yang bisa diikuti" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+    </div></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="lbl"><span>07</span><i></i><span>/faq</span></div>
+  <div class="side"><span>/faq</span></div>
+  <div class="in">
+    <h2 class="fh sp">Before you ask me about.<br>There's what most people want to know.</h2>
+    <div class="faqs">
+      <div class="fq rv" style="--i:0"><button>What kind of projects do you usually take on?<i></i></button><div class="fa"><div><p>Websites for UMKM, schools, and personal brands — landing pages, portfolios, company profiles, and learning platforms. If it lives on the web, I can build it.</p><b>01</b></div></div></div>
+      <div class="fq rv" style="--i:1"><button>What’s your creative process like?<i></i></button><div class="fa"><div><p>We discuss goals first, then I design, build, and test — on desktop and on your phone — before launch. You see progress at every step.</p><b>02</b></div></div></div>
+      <div class="fq rv" style="--i:2"><button>What do you need from me to get started?<i></i></button><div class="fa"><div><p>Your goal, your content (text and photos if you have them), and any reference you like. No content yet? I can help shape it.</p><b>03</b></div></div></div>
+      <div class="fq rv" style="--i:3"><button>What makes your work different from others?<i></i></button><div class="fa"><div><p>I build everything myself, from design to code, and I test on real phones. No templates, no shortcuts — and I explain every step in plain words.</p><b>04</b></div></div></div>
+      <div class="fq rv" style="--i:4"><button>Can I see more examples of your work?<i></i></button><div class="fa"><div><p>Yes — all my live sites are on GitHub (orionrusel-rgb), or scroll up to Best Works and Latest Portfolio.</p><b>05</b></div></div></div>
+    </div>
+    <div class="more rv"><div><h3>Still have questions?</h3><p>Feel free to get in touch — I’ll gladly clarify the details and help you decide if this is the right fit for your project.</p></div><a class="btn" href="mailto:orionrusel@gmail.com"><span class="btn-roll"><span class="btn-roll-stack"><span class="btn-roll-copy">Ask me</span><span class="btn-roll-copy">Ask me</span></span></span></a></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="kontak">
+  <div class="links rv"><a class="nm" href="#hero">Axell</a><a href="https://www.instagram.com/_3xellentt" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.linkedin.com/in/russel-orion-exelent-de-misbach-827890367/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://wa.me/62881036422291" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><a href="https://github.com/orionrusel-rgb" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="mailto:orionrusel@gmail.com" aria-label="Gmail"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></a></div>
+  <div class="av"><i></i>I'm available for new projects</div>
+  <div class="fm"><div><h2>Let’s work together <em>✦</em></h2><h2>Let’s work together <em>✦</em></h2></div><div><h2>Let’s work together <em>✦</em></h2><h2>Let’s work together <em>✦</em></h2></div></div>
+  <a class="btn" href="https://wa.me/62881036422291"><span class="btn-roll"><span class="btn-roll-stack"><span class="btn-roll-copy">Book a call with me</span><span class="btn-roll-copy">Book a call with me</span></span></span></a>
+  <div class="copy"><span>© 2026 All rights reserved</span><span>Designed &amp; built by Axel</span></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
